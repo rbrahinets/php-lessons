@@ -18,6 +18,6 @@ if (trim($name) == "") {
         echo "<p>Key: $key, Value: $value</p>";
     }
 
-    header("Location: about.php");
+    header("Location: ../pages/about.php");
     exit();
 }
